@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5b00f5"><title>CampusNova | Learn Smart. Achieve More.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <section id="loginView" class="login-wrap">
+      <div class="login-brand"><div class="brand-mark">✦</div><div><b>CampusNova</b><small>Learn Smart. Achieve More.</small></div></div>
+      <div class="login-card">
+        <div class="eyebrow">WELCOME TO CAMPUSNOVA</div><h1>Learning, connected.</h1><p class="muted">Sign in to continue to your academic workspace.</p>
+        <div class="role-switch"><button class="active" data-role="student">Student</button><button data-role="lecturer">Lecturer</button></div>
+        <label>Email or username<input id="loginUser" value="charlesk" autocomplete="username"></label>
+        <label>Password<input id="loginPass" type="password" value="demo123" autocomplete="current-password"></label>
+        <button id="signIn" class="primary full">Sign in <span>→</span></button>
+        <div id="loginError" class="error hidden"></div>
+        <div class="demo-hint"><b>Demo access</b><br><span id="demoHint">Student: charlesk / demo123</span><button id="showAccounts" class="text-button">View test accounts</button><button id="createAccount" class="text-button">Create a demo account</button></div>
+      </div>
+      <div class="login-foot">A unified academic experience for MUST.</div>
+    </section>
+
+    <section id="shell" class="shell hidden">
+      <aside class="sidebar">
+        <div class="side-brand"><div class="brand-mark">✦</div><div><b>CampusNova</b><small>ACADEMIC PORTAL</small></div></div>
+        <div class="side-profile"><div id="sideAvatar" class="avatar">C</div><div><b id="sideName">Kabunga Charles</b><small id="sideRole">Student account</small></div></div>
+        <div class="nav-label">WORKSPACE</div><nav id="sideNav"></nav>
+        <div class="sidebar-bottom"><div class="demo-pill"><span></span> Demonstration environment</div><button class="nav-link" data-page="settings"><span>⚙</span> Settings</button><button id="logout" class="nav-link logout"><span>↪</span> Sign out</button></div>
+      </aside>
+      <main class="main-area">
+        <header class="topbar"><div class="mobile-brand"><span class="brand-mark">✦</span> CampusNova</div><div class="breadcrumb" id="breadcrumb">Student / Overview</div><div class="top-actions"><span class="demo-tag">DEMO</span><button class="icon-btn" data-page="notifications" title="Notifications">♧</button><button class="profile-chip" id="profileChip"><span id="topAvatar">C</span><b id="topName">Charles</b></button></div></header>
+        <div id="content" class="content"></div>
+        <nav id="mobileNav" class="mobile-nav"></nav>
+      </main>
+    </section>
+    <div id="modalRoot"></div>
+    <div id="toast" class="toast"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
